@@ -102,7 +102,7 @@ Infisical custom resource. An existing unrelated Secret with the same name
 in another namespace can prevent automatic reflection there.
 
 The Harbor `DOCKER_CONFIG_JSON` value was created from
-`/jenkins/registries/harbor` credentials for `harbor.dev.raulstechtips.dev`.
+`/jenkins/registries/harbor` credentials for `harbor.prod.raulstechtips.dev`.
 It is a stored copy. Rotating `Username` or `Password` in the Jenkins folder
 does not regenerate this JSON. Update the JSON source when those credentials
 change.

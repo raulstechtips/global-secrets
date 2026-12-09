@@ -3,6 +3,8 @@ project-config:
   project-description: "Helm chart for shared Infisical registry secrets"
   project-namespace: default
   publish-targets: [ghcr]
+  argo-deploy-targets:
+    - global-secrets
   pipeline-steps:
     helm-test: true
     trivy-scan: true
